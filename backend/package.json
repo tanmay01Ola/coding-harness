@@ -8,5 +8,9 @@
   },
   "peerDependencies": {
     "typescript": "^5"
+  },
+  "dependencies": {
+    "@openrouter/sdk": "^1.5.211",
+    "dotenv": "^18.0.10"
   }
 }
